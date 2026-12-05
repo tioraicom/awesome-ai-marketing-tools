@@ -207,6 +207,7 @@ Producing and repurposing video and audio for channels.
 - **[Descript](https://www.descript.com/)** — Edits video by editing the transcript, which makes cutting a long recording much faster. `Freemium` `Web` `Windows` `macOS` · [alternatives](https://tiorai.com/alternatives/descript-alternatives/)
 - **[HeyGen](https://www.heygen.com/)** — Presenter videos from a script, with translation that keeps lip movement matched. `Freemium` `Web` `API`
 - **[InVideo](https://invideo.io/)** — Turns a brief or an article into a finished marketing video from stock and templates. `Freemium` `Web`
+- **[Kling AI](https://kling.ai/)** — Product video ads, image-to-video campaign shots, and motion-controlled brand creatives with hosted OAuth MCP integration. `Freemium` `Web` `API`
 - **[Opus Clip](https://www.opus.pro/)** — Cuts long video into short clips and ranks them by predicted performance. `Freemium` `Web`
 - **[Pictory](https://pictory.ai/)** — Converts blog posts and webinars into short branded videos with captions. `Paid` `Web`
 - **[Runway](https://runway.com/)** — Video generation and editing tools used in production work rather than only demos. `Freemium` `Web` `API`
