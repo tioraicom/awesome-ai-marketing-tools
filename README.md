@@ -85,6 +85,7 @@ Campaigns, lifecycle flows, and deliverability.
 - **[Beehiiv](https://www.beehiiv.com/)** — Newsletter platform with growth tooling and ad network access built for publishers. `Freemium` `Web`
 - **[Brevo](https://www.brevo.com/)** — Email, SMS, and automation with generated subject lines, priced by send rather than contact. `Freemium` `Web` `API`
 - **[Customer.io](https://customer.io/)** — Behavioural messaging where the journey is built on event data rather than list membership. `Paid` `Web` `API`
+- **[FirstSales](https://firstsales.io/)** — Cold email that finds and verifies leads, drafts each email for review, and sends from unlimited warmed mailboxes. `Paid` `Web` `API`
 - **[Klaviyo](https://www.klaviyo.com/)** — Lifecycle marketing for online stores, with predicted lifetime value driving segmentation. `Freemium` `Web` `API`
 - **[Mailchimp](https://mailchimp.com/)** — Campaign platform with generated content and send-time optimisation, familiar to most teams. `Freemium` `Web` `iOS` `Android` `API`
 - **[MailerLite](https://www.mailerlite.com/)** — Lightweight email marketing with drafting help, aimed at creators and small businesses. `Freemium` `Web` `API`
