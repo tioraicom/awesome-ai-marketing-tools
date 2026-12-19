@@ -115,6 +115,7 @@ Journeys, orchestration, and the plumbing between marketing systems.
 - **[HubSpot](https://www.hubspot.com/)** — Marketing, sales, and service in one platform, with assistants across each hub. `Freemium` `Web` `iOS` `Android` `API` · [vs Zapier](https://tiorai.com/compare/hubspot-ai-vs-zapier-ai/)
 - **[Iterable](https://iterable.com/)** — Journey builder with experimentation on message content and timing at each step. `Paid` `Web` `API`
 - **[Marketo Engage](https://business.adobe.com/products/marketo/adobe-marketo.html)** — Adobe's demand generation platform, with predictive audiences and content scoring. `Paid` `Web` `API`
+- **[Momentum AI Managed Agents](https://agents.needmomentum.com)** - Managed 24/7 AI operators for lead response, qualification, booking, and CRM workflow automation across multi-location businesses with human oversight.
 - **[Ortto](https://ortto.com/)** — Joins customer data, journeys, and analytics rather than keeping them in separate tools. `Paid` `Web` `API`
 - **[Zapier](https://zapier.com/)** — The widest connector library available, which is usually what decides a marketing stack. `Freemium` `Web` `API`
 
