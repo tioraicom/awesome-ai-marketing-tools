@@ -204,6 +204,7 @@ Producing the visual assets a campaign needs.
 
 Producing and repurposing video and audio for channels.
 
+- **[Ace Data Cloud Maestro](https://studio.acedata.cloud/maestro)** — Turns a brief and product images into a narrated video draft and lets marketers revise the existing cut by task ID. `Paid` `Web` `API`
 - **[Descript](https://www.descript.com/)** — Edits video by editing the transcript, which makes cutting a long recording much faster. `Freemium` `Web` `Windows` `macOS` · [alternatives](https://tiorai.com/alternatives/descript-alternatives/)
 - **[HeyGen](https://www.heygen.com/)** — Presenter videos from a script, with translation that keeps lip movement matched. `Freemium` `Web` `API`
 - **[InVideo](https://invideo.io/)** — Turns a brief or an article into a finished marketing video from stock and templates. `Freemium` `Web`
