@@ -123,6 +123,7 @@ Journeys, orchestration, and the plumbing between marketing systems.
 Understanding a market before spending money on it.
 
 - **[Attest](https://www.askattest.com/)** — Consumer research surveys with panel access, and analysis produced from the responses. `Paid` `Web`
+- **[B2B Influencers](https://b2binfluencer.marketing/)** — Helps marketers compare newsletters and podcasts by topic and check sponsor mentions against public sources. `Free` `Web` `API`
 - **[Brandwatch](https://www.brandwatch.com/)** — Social listening across a very large index, with sentiment and trend detection over time. `Paid` `Web` `API`
 - **[Glimpse](https://meetglimpse.com/)** — Surfaces rising search trends earlier than the mainstream trend tools do. `Freemium` `Web` `Browser Extension`
 - **[GWI](https://www.gwi.com/)** — Audience research from a global consumer survey, queried in plain language. `Paid` `Web`
