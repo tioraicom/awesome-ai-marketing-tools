@@ -170,6 +170,7 @@ Testing and improving what happens after the click.
 Finding accounts, enriching them, and getting a first conversation.
 
 - **[Apollo.io](https://www.apollo.io/)** — Contact database with sequencing and enrichment, and a free tier large enough to test with. `Freemium` `Web` `API` `Browser Extension`
+- **[Autotouch AI](https://www.autotouch.ai/)** — AI-first B2B sales engagement platform with Research Tables, 5-provider verified email and mobile enrichment, multichannel sequences (email, LinkedIn, 6-line parallel dialer), 2-way Attio/HubSpot sync, and a hosted MCP server. `Freemium` `Web` `API` `Browser Extension`
 - **[Clay](https://www.clay.com/)** — Builds target account lists, enriches each row from many data providers, and scores fit. `Freemium` `Web` `API`
 - **[Clearbit](https://clearbit.com/)** — Company and contact enrichment, now part of HubSpot, used to score and route inbound leads. `Paid` `Web` `API`
 - **[Common Room](https://www.commonroom.io/)** — Detects buying signals across community, social, and product usage rather than form fills. `Freemium` `Web` `API`
