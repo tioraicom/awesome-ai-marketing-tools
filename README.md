@@ -5,7 +5,7 @@
 > A curated list of AI tools for content, social media, advertising, automation, analytics, CRO, and growth.
 
 <!-- counts:start -->
-![Tools](https://img.shields.io/badge/tools-95-informational)
+![Tools](https://img.shields.io/badge/tools-96-informational)
 ![Categories](https://img.shields.io/badge/categories-13-informational)
 <!-- counts:end -->
 ![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen)
@@ -195,6 +195,7 @@ Producing the visual assets a campaign needs.
 - **[Canva](https://www.canva.com/)** — Template-driven design with brand kits and bulk resizing, and the default for most marketing teams. `Freemium` `Web` `Windows` `macOS` `iOS` `Android`
 - **[Celtra](https://www.celtra.com/)** — Creative automation that produces thousands of sized variants from one master design. `Paid` `Web` `API`
 - **[Firefly](https://www.adobe.com/products/firefly.html)** — Adobe's generation tools, trained on licensed imagery, which matters for commercial use. `Freemium` `Web`
+- **[MartLLM](https://martllm.com/)** — Generates campaign product images and five-second clips from a prompt, quoting the price before each call. `Paid` `API`
 - **[Photoroom](https://www.photoroom.com/)** — Removes backgrounds and builds product scenes, aimed at commerce catalogue imagery. `Freemium` `Web` `iOS` `Android` `API`
 - **[Pixelcut](https://www.pixelcut.ai/)** — Product photography editing on a phone, aimed at sellers without a studio. `Freemium` `Web` `iOS` `Android`
 - **[Recraft](https://www.recraft.ai/)** — Generates vector illustrations and icons in a consistent style, which brand work usually needs. `Freemium` `Web` `API`
