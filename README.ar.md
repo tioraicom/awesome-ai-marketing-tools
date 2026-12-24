@@ -5,7 +5,7 @@
 > قائمة منتقاة لأدوات الذكاء الاصطناعي في المحتوى والتواصل الاجتماعي والإعلان والأتمتة والتحليلات وتحسين التحويل والنمو.
 
 <!-- counts:start -->
-![Tools](https://img.shields.io/badge/tools-95-informational)
+![Tools](https://img.shields.io/badge/tools-96-informational)
 ![Categories](https://img.shields.io/badge/categories-13-informational)
 <!-- counts:end -->
 ![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen)
@@ -205,6 +205,7 @@
 - **[Canva](https://www.canva.com/)** — تصميم تقوده القوالب بأطقم علامة وتغيير مقاسات بالجملة، والخيار الافتراضي لأكثر فرق التسويق. `Freemium` `Web` `Windows` `macOS` `iOS` `Android`
 - **[Celtra](https://www.celtra.com/)** — أتمتة إبداعية تنتج آلاف الصيغ بمقاساتها من تصميم رئيسي واحد. `Paid` `Web` `API`
 - **[Firefly](https://www.adobe.com/products/firefly.html)** — أدوات التوليد من Adobe، مدرَّبة على صور مرخَّصة، وذلك يهم في الاستعمال التجاري. `Freemium` `Web`
+- **[MartLLM](https://martllm.com/)** — يُنشئ صور منتجات للحملات ومقاطع من خمس ثوانٍ من وصف نصي، مع تسعير كل طلب قبل تنفيذه. `Paid` `API`
 - **[Photoroom](https://www.photoroom.com/)** — يحذف الخلفيات ويبني مشاهد منتجات، موجّه لصور كتالوجات التجارة. `Freemium` `Web` `iOS` `Android` `API`
 - **[Pixelcut](https://www.pixelcut.ai/)** — تحرير صور المنتجات على الهاتف، موجّه للباعة بلا استوديو. `Freemium` `Web` `iOS` `Android`
 - **[Recraft](https://www.recraft.ai/)** — يولّد رسومًا وأيقونات متجهية بأسلوب متسق، وهو ما يحتاجه عمل العلامات عادةً. `Freemium` `Web` `API`
