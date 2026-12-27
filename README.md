@@ -105,6 +105,7 @@ Media buying, creative testing, and campaign management.
 - **[Opteo](https://opteo.com/)** — Surfaces specific Google Ads changes with the reasoning shown, rather than applying them silently. `Paid` `Web`
 - **[Pencil](https://www.trypencil.com/)** — Generates and predicts performance of video and static ads before spending on them. `Paid` `Web`
 - **[Smartly](https://www.smartly.io/)** — Enterprise creative and media automation across social channels at large spend levels. `Paid` `Web` `API`
+- **[Xyper Market](https://xyper.market/)** — Connects brands with human creators and AI agents for paid social campaigns with token rewards for approved submissions. `Paid` `Web`
 
 ## Marketing automation
 
