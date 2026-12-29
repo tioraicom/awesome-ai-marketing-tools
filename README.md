@@ -99,6 +99,7 @@ Media buying, creative testing, and campaign management.
 
 - **[AdCreative.ai](https://www.adcreative.ai/)** — Generates ad creative variants and scores them against past performance data. `Paid` `Web`
 - **[Adzooma](https://adzooma.com/)** — Cross-network campaign management with suggested optimisations for smaller advertisers. `Freemium` `Web`
+- **[AIAds](https://aiads.im/)** — Turns text or a product image into hook videos and ad images for TikTok, YouTube, Instagram, Facebook, and X without login; failed runs are refunded. `Freemium` `Web`
 - **[Bïrch](https://bir.ch/)** — Rule-based automation across Meta, Google, and TikTok, with rules you can read and audit. `Paid` `Web`
 - **[Madgicx](https://madgicx.com/)** — Meta advertising automation with creative analysis and audience recommendations. `Paid` `Web`
 - **[Motion](https://motionapp.com/)** — Creative analytics that reports which visual elements drove performance, not just which ad won. `Paid` `Web`
